@@ -7,7 +7,11 @@ import java.util.List;
  */
 public class Readme {
     
+<<<<<<< HEAD
     private String title;
+=======
+    private String filename;
+>>>>>>> c46eda83280ed441838d4a42dab0cd030df8559b
     private String description;
     private List<String> requirements;
     private String command;
@@ -18,7 +22,11 @@ public class Readme {
      * @return the title
      */
     public String getTitle() {
+<<<<<<< HEAD
         return title;
+=======
+        return filename;
+>>>>>>> c46eda83280ed441838d4a42dab0cd030df8559b
     }
 
     /**
@@ -26,8 +34,13 @@ public class Readme {
      *
      * @param title the new title
      */
+<<<<<<< HEAD
     public void setTitle(String title) {
         this.title = title;
+=======
+    public void setTitle(String filename) {
+        this.filename = filename;
+>>>>>>> c46eda83280ed441838d4a42dab0cd030df8559b
     }
 
     /**
@@ -107,7 +120,11 @@ public class Readme {
     @Override
     public String toString() {
         String output = "";
+<<<<<<< HEAD
         output += String.format("# %s\n\n", title);
+=======
+        output += String.format("# %s\n\n", filename);
+>>>>>>> c46eda83280ed441838d4a42dab0cd030df8559b
         output += String.format("%s\n\n", description);
         output += String.format("## Requirements:\n\n");
         for (String requirement : requirements) {
