@@ -1,10 +1,10 @@
-# Week 13 Lab
+# Lab 11 CS1121
 
-This is for lab 11 of CS1121, to learn how to use Github more.
+Learn how to use printwriters, filename class, and github repo
 
 ## Requirements:
 
-- The requirements are to use a PrintWriter method, use the file class, and use GitHub repo.
+- Be able to use printwriters, filename, and git repos.
 
 ## Running:
 
